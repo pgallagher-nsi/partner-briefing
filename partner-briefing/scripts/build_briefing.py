@@ -10,9 +10,9 @@ The JSON spec (all text is plain; keep it short):
 {
   "partner": "Example Org",
   "org": "ExNGO",   (your organization's short name; optional)
-  "subtitle": "For: USDA Food for Progress, Zambia (ExNGO prime, Example Org sub)",
-  "prepared": "2026-12-02",
-  "prepared_for": "Call on 2026-12-05",
+  "subtitle": "For: USDA agriculture opportunity, Zambia (ExNGO prime, Example Org sub)",
+  "prepared": "2027-01-04",
+  "prepared_for": "",   (optional; public facts only, never call details)
   "id_line": "HQ Lusaka, Zambia | No US EIN or UEI found | example.org",
   "sections": [
     {"heading": "Bottom line", "bullets": ["...", "..."]},
@@ -20,7 +20,7 @@ The JSON spec (all text is plain; keep it short):
     ...
   ],
   "sources": [
-    {"n": 1, "label": "Gov", "text": "USAspending.gov recipient search, accessed 2026-12-02", "url": "https://..."},
+    {"n": 1, "label": "Gov", "text": "USAspending.gov recipient search, accessed 2027-01-04", "url": "https://..."},
     ...
   ]
 }
@@ -31,10 +31,10 @@ with "INTERNAL:" is shaded so readers see at a glance it must not be shared.
 Optional page 2, "team_fit" (all of it is INTERNAL, so it may cite Internal
 sources without the prefix):
   "team_fit": {
-    "notice": "USDA Food for Progress FY2027 NOFO [6]"  (or "Funding notice not found"),
-    "capabilities_date": "2026-01-15",
+    "notice": "USDA agriculture opportunity FY2027 NOFO [6]"  (or "Funding notice not found"),
+    "capabilities_date": "2026-10-01",
     "table": [["Dimension", "ExNGO", "Partner", "Complement or gap"],
-              ["Sectors", "School feeding, WASH [7]", "Health, nutrition [1]", "Complement: ..."], ...],
+              ["Sectors", "Nutrition, MEL [7]", "Health, nutrition [1]", "Complement: ..."], ...],
     "ideas": ["...", "..."],          (2 to 4; omit when no notice was found)
     "watch_outs": ["...", "..."]      (1 or 2)
   }

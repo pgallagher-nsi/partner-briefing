@@ -73,7 +73,7 @@ Step B, profile by UEI (replace the UEI, country code and dates; fiscal years ru
 ```javascript
 const API='https://api.usaspending.gov/api/v2/';
 const post=async(p,b)=>(await fetch(API+p,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)})).json();
-const UEI='<UEI>', CC='<ISO3 country code, e.g. CMR, MWI, CIV>';
+const UEI='<UEI>', CC='<ISO3 country code, e.g. ZMB>';
 const tp=[{start_date:'2021-10-01', end_date:'2026-09-30'}];          // last 5 fiscal years
 const f={recipient_search_text:[UEI], time_period:tp};
 const fields=['Award ID','Award Amount','Awarding Agency','Awarding Sub Agency','Start Date','End Date','Place of Performance Country Code','Description'];

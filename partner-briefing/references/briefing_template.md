@@ -29,9 +29,9 @@ INTERNAL note, the comparison table, and, only when a funding notice was found, 
 
 | Dimension | ExNGO | Partner | Complement or gap |
 |---|---|---|---|
-| Sectors | School feeding, WASH, MEL [8] | Agriculture, health [1] | Complement: partner covers agriculture [1,8] |
-| Geography | Registered, moderate history [8] | 12 years in the target province [1] | Complement: partner's field presence [1,8] |
-| Donor rules | USDA prime experience [8] | USAID sub only [3] | Gap: partner new to USDA rules [3,8] |
+| Sectors | Nutrition, MEL [8] | Agriculture, health [1] | Complement: partner covers agriculture [1,8] |
+| Geography | No field office in the country [8] | 10 years in the target province [1] | Complement: partner's field presence [1,8] |
+| Donor rules | US government prime experience [8] | USAID sub only [3] | Gap: partner new to USDA rules [3,8] |
 
 Every cell except the Dimension column carries markers, including Complement or gap. Without a funding
 notice, keep only the rows that show a real complement or gap; if none is left, omit the table and say
@@ -43,31 +43,31 @@ so in the note.
 {
   "partner": "Example Health Alliance (EHA)",
   "org": "ExNGO",
-  "subtitle": "For: USDA Food for Progress FY2027 (NOFO USDA-FAS-10606-0000-27-0000), Zambia (ExNGO prime, EHA sub)",
+  "subtitle": "For: USDA agriculture opportunity FY2027 (NOFO USDA-FAS-00000-0000-27-0000), Zambia (ExNGO prime, EHA sub)",
   "id_line": "Lusaka, Zambia; US office Washington, DC | EIN 00-0000000 | UEI XXXXXXXXXXXX | example.org | Not to be confused with Example Health Associates (Texas) [1,2,3]",
-  "prepared": "2026-12-02",
+  "prepared": "2027-01-04",
   "prepared_for": "",
   "sections": [
     {"heading": "Bottom line", "bullets": [
-      "Good country fit: 12 years in Zambia's Eastern Province [1]; two USAID agriculture awards there since 2019 [3].",
-      "Flag: FY2024 single audit reported a material weakness in internal controls [2]. Ask what was fixed.",
-      "Gap: no school feeding or commodity-management experience found [1,3]."
+      "Good country fit: 10 years in the target province of Zambia [1]; two USAID agriculture awards there [3].",
+      "Flag: the latest single audit reported a finding on internal controls [2]. Ask what was fixed.",
+      "Gap: no US government prime award found [1,3]."
     ]},
-    {"heading": "Profile", "bullets": ["Founded 2012 [1]. Revenue $4.2M, FY ending Jun 2025 [2]. Staff size: not found."]},
-    {"heading": "Leadership", "bullets": ["Jane Doe, Executive Director; John Roe, Finance Director (website, as of Dec 2026) [1]."]},
-    {"heading": "Funding and track record", "bullets": ["US government: $6.1M obligated FY2022 to FY2026, all USAID [3]."]},
-    {"heading": "Compliance flags", "bullets": ["No active SAM.gov exclusions found for 'Example Health Alliance', 'EHA' or the UEI (searched 2026-12-02) [4].", "SAM.gov registration: active to 2027-05-01 per HigherGov (third-party copy, not checked in SAM.gov) [7]."]},
-    {"heading": "What we already know", "bullets": ["INTERNAL: Met at a USDA partner meeting in March 2025 [5]. Call set for 9 Dec with the Executive Director [5]. Capability statement on file [6]."]},
-    {"heading": "Questions for the call", "bullets": ["What corrective actions followed the FY2024 audit finding?"]}
+    {"heading": "Profile", "bullets": ["Founded 2010 [1]. Revenue $1.0M, FY2025 [2]. Staff size: not found."]},
+    {"heading": "Leadership", "bullets": ["Jane Doe, Executive Director; John Roe, Finance Director (website, as of Jan 2027) [1]."]},
+    {"heading": "Funding and track record", "bullets": ["US government: $2.0M obligated FY2022 to FY2026, all USAID [3]."]},
+    {"heading": "Compliance flags", "bullets": ["No active SAM.gov exclusions found for 'Example Health Alliance', 'EHA' or the UEI (searched 2027-01-04) [4].", "SAM.gov registration: active to 2027-09-30 per HigherGov (third-party copy, not checked in SAM.gov) [7]."]},
+    {"heading": "What we already know", "bullets": ["INTERNAL: Met at a partner event in 2025 [5]. Call scheduled with the Executive Director [5]. Capability statement on file [6]."]},
+    {"heading": "Questions for the call", "bullets": ["What corrective actions followed the audit finding?"]}
   ],
   "sources": [
-    {"n": 1, "label": "Self", "text": "EHA website, About and Team pages, accessed 2026-12-02", "url": "https://example.org/about"},
+    {"n": 1, "label": "Self", "text": "EHA website, About and Team pages, accessed 2027-01-04", "url": "https://example.org/about"},
     {"n": 2, "label": "Gov", "text": "IRS Form 990 data and single audit via ProPublica Nonprofit Explorer", "url": "https://projects.propublica.org/nonprofits/organizations/000000000"},
-    {"n": 3, "label": "Gov", "text": "USAspending.gov API, recipient UEI XXXXXXXXXXXX, accessed 2026-12-02"},
-    {"n": 4, "label": "Gov", "text": "SAM.gov exclusions search, 2026-12-02", "url": "https://sam.gov/search/?index=ex"},
-    {"n": 5, "label": "Internal", "text": "Email, 'USDA partner meeting follow-up', 14 Mar 2025"},
+    {"n": 3, "label": "Gov", "text": "USAspending.gov API, recipient UEI XXXXXXXXXXXX, accessed 2027-01-04"},
+    {"n": 4, "label": "Gov", "text": "SAM.gov exclusions search, 2027-01-04", "url": "https://sam.gov/search/?index=ex"},
+    {"n": 5, "label": "Internal", "text": "Email, 'Introduction and next steps', 1 Jan 2025"},
     {"n": 6, "label": "Self", "text": "EHA capability statement (copy held by ExNGO in its partner folder for EHA)"},
-    {"n": 7, "label": "Third", "text": "HigherGov awardee page (copy of SAM.gov data), accessed 2026-12-02"}
+    {"n": 7, "label": "Third", "text": "HigherGov awardee page (copy of SAM.gov data), accessed 2027-01-04"}
   ]
 }
 ```
